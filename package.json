@@ -1,0 +1,17 @@
+{
+  "name": "notetaker",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "ashrar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon backend/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
